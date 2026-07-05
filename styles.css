@@ -1,0 +1,444 @@
+/* ==========================
+Base Page Styles
+========================== */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+
+    background-color: #f4f1e8;
+
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    line-height: 1.6;
+
+    color: #1f1f1f;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+}
+
+/* ==========================
+Type Hierarchy
+========================== */
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+h1 {
+    margin: 0;
+
+    font-size: 56px;
+}
+
+h2 {
+    margin-top: 0;
+
+    font-size: 34px;
+
+    color: #2f3a3d;
+}
+
+h3 {
+    font-size: 24px;
+
+    color: #2f3a3d;
+}
+
+p,
+li {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ==========================
+Site Header
+========================== */
+
+.site-title {
+    background-color: white;
+
+    border: 2px solid black;
+
+    padding: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.title-text {
+    text-align: center;
+}
+
+.site-title a {
+    text-decoration: none;
+}
+
+.site-title-link {
+    color: inherit;
+}
+
+.site-subtitle {
+    margin-top: 8px;
+    margin-bottom: 0;
+
+    color: #2f3a3d;
+
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* ==========================
+Navigation Bar
+========================== */
+
+.nav-bar {
+    background-color: #2f3a3d;
+
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.nav-bar ul {
+    margin: 0;
+    padding: 0;
+
+    list-style-type: none;
+
+    display: flex;
+    justify-content: center;
+}
+
+.nav-bar li {
+    margin: 0;
+}
+
+.nav-bar a {
+    display: block;
+
+    padding: 15px 30px;
+
+    color: white;
+
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-bar a:hover {
+    background-color: #d4af37;
+
+    color: #2f3a3d;
+}
+
+/* ==========================
+Page Content
+========================== */
+
+.page-content {
+    flex: 1;
+
+    background-color: #f4f1e8;
+
+    padding: 30px;
+
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+}
+
+/* ==========================
+Decorative Headers
+========================== */
+
+.decorative-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    text-align: center;
+}
+
+.decorative-header .line {
+    flex: 1;
+
+    max-width: 200px;
+    height: 2px;
+
+    background-color: #d4af37;
+}
+
+.decorative-header .star {
+    color: #d4af37;
+}
+
+/* ==========================
+Intro Text
+========================== */
+
+.resources-intro {
+    max-width: 850px;
+
+    margin: 0 auto 40px auto;
+
+    text-align: center;
+}
+
+/* ==========================
+Content Sections
+========================== */
+
+.upper-content,
+.middle-content,
+.lower-content {
+    max-width: 950px;
+
+    margin: 0 auto 40px auto;
+    padding: 25px;
+
+    background-color: #fff8e7;
+
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+.upper-content p:last-child,
+.middle-content p:last-child,
+.lower-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==========================
+Lists
+========================== */
+
+ul {
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* ==========================
+Decorative Divider
+========================== */
+
+.section-divider {
+    width: 80%;
+    height: 2px;
+
+    margin: 50px auto;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d4af37,
+        transparent
+    );
+
+    position: relative;
+}
+
+.section-divider::before {
+    content: "✦";
+
+    position: absolute;
+    top: -15px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background-color: #f4f1e8;
+
+    padding: 0 15px;
+
+    color: #d4af37;
+    font-size: 24px;
+}
+
+/* ==========================
+Buttons
+========================== */
+
+.button {
+    display: inline-block;
+
+    margin-top: 10px;
+    padding: 12px 24px;
+
+    background-color: #2f3a3d;
+
+    color: white;
+
+    text-decoration: none;
+
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #d4af37;
+
+    color: #2f3a3d;
+}
+
+/* ==========================
+Footer
+========================== */
+
+.footer {
+    background-color: #2f3a3d;
+
+    border: 2px solid black;
+
+    color: white;
+
+    padding: 20px;
+}
+
+.footer-content {
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-evenly;
+
+    gap: 20px;
+}
+
+.footer-section {
+    width: 30%;
+
+    text-align: center;
+}
+
+.footer-section h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+
+    color: white;
+
+    font-size: 22px;
+}
+
+.footer-section ul {
+    margin: 0;
+    padding: 0;
+
+    list-style-type: none;
+}
+
+.footer-section li {
+    margin-bottom: 6px;
+}
+
+.footer-section a {
+    color: white;
+
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================
+Copyright
+========================== */
+
+.copyright {
+    background-color: #2f3a3d;
+
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+
+    color: white;
+
+    padding: 8px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+.copyright p {
+    margin: 0;
+}
+
+/* ==========================
+Mobile Layout
+========================== */
+
+@media screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .site-title {
+        padding: 20px;
+    }
+
+    .site-subtitle {
+        font-size: 16px;
+    }
+
+    .nav-bar ul {
+        flex-direction: column;
+    }
+
+    .nav-bar a {
+        padding: 12px;
+
+        text-align: center;
+    }
+
+    .page-content {
+        padding: 20px;
+    }
+
+    .decorative-header {
+        gap: 8px;
+    }
+
+    .decorative-header .line {
+        max-width: 80px;
+    }
+
+    .upper-content,
+    .middle-content,
+    .lower-content {
+        padding: 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+}
